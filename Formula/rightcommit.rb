@@ -7,6 +7,12 @@ class Rightcommit < Formula
   sha256 "8542ab661e580391f56c2be434db164edbd7ab83b8ab739b9be843be1c554822"
   license "Apache-2.0"
 
+  bottle do
+    root_url "https://github.com/rightcommit/homebrew-tap/releases/download/rightcommit-1.10.8"
+    rebuild 1
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "721a647019825d75d54b93e414b4511622ed3d4f184b70dbd10c74a3f9746b4f"
+  end
+
   depends_on "cmake" => :build
   depends_on "pkgconf" => :build
   depends_on "protobuf" => :build
