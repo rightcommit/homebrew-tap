@@ -2,16 +2,10 @@
 class Rightcommit < Formula
   desc "Self-hosted, Rust-built orchestration for Claude Code, Codex and Pi Agent"
   homepage "https://rightcommit.com"
-  url "https://static.crates.io/crates/rightcommit/rightcommit-1.10.7.crate"
-  version "1.10.7"
-  sha256 "570a229725bca66c6c81569d8e4286c1767175ff0b936bea70c79d50f284c427"
+  url "https://static.crates.io/crates/rightcommit/rightcommit-1.10.8.crate"
+  version "1.10.8"
+  sha256 "8542ab661e580391f56c2be434db164edbd7ab83b8ab739b9be843be1c554822"
   license "Apache-2.0"
-
-  bottle do
-    root_url "https://github.com/rightcommit/homebrew-tap/releases/download/rightcommit-1.10.7"
-    rebuild 1
-    sha256 cellar: :any_skip_relocation, arm64_sequoia: "4631d8df15c3bd5836ba2bc9ddcb25b5a5467ac1bc32637d01c280034bdc19dd"
-  end
 
   depends_on "cmake" => :build
   depends_on "pkgconf" => :build
